@@ -16,7 +16,7 @@ Pokud evidujete tržby jen pro sebe na pár pokladnách, nejspíš vám stačí 
 
 ### Fronta tržeb
 
-Tržba se uloží do databáze vaší aplikace ve stejné transakci jako prodej. Pokud server finanční správy nebo internet nefunguje, fronta ji posílá znovu, dokud neprojde, a přežije i restart aplikace. Víc instancí aplikace nad jednou databází pošle každou tržbu právě jednou. Když tržba čeká na doručení déle než 24 hodin, zapíše se varování do logu, po 48 hodinách od uskutečnění chyba. Funguje s Entity Framework Core, testováno na SQLite a PostgreSQL.
+Fronta běží přímo ve vaší aplikaci, takže u zákazníků neinstalujete a nehlídáte žádnou další službu. Tržba se uloží do databáze vaší aplikace ve stejné transakci jako prodej: buď se uloží obojí, nebo nic. Pokud server finanční správy nebo internet nefunguje, fronta ji posílá znovu, dokud neprojde, a přežije i restart aplikace. Víc instancí aplikace nad jednou databází pošle každou tržbu právě jednou. Když tržba čeká na doručení déle než 24 hodin, zapíše se varování do logu, po 48 hodinách od uskutečnění chyba. Funguje s Entity Framework Core, testováno na SQLite a PostgreSQL.
 
 ### Obnova pokladních certifikátů
 
