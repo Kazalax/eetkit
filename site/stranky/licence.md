@@ -4,7 +4,7 @@ description: Licenční podmínky placeného rozšíření EetKit Pro: rozsah li
 ---
 # Licenční podmínky EetKit Pro
 
-Platí od 21. 11. 2026.
+Platí od 27. 11. 2026.
 
 ## 1. Kdo a co
 
@@ -54,11 +54,13 @@ Platí od 21. 11. 2026.
 
 5.2 Automatická obnova pokladních certifikátů je ve výchozím stavu vypnutá. Zatím je ověřená jen proti testovacímu serveru postavenému podle oficiální specifikace, ne proti skutečnému serveru CA EET. Kdo ji zapne, nese riziko, že se u skutečného serveru zachová jinak, a sám hlídá platnost certifikátů (Pro k tomu nabízí kontrolu stavu).
 
-5.3 Pro se poskytuje ve stavu, v jakém je. Poskytovatel opravuje nahlášené chyby v rámci podpory podle bodu 4.2, ale nezaručuje, že Pro bude bez chyb nebo že se bude hodit pro konkrétní účel nabyvatele.
+5.3 Pro se poskytuje ve stavu, v jakém je. Je ověřené proti testovacímu prostředí (playgroundu) finanční správy, v produkčním prostředí EET zatím ne. Poskytovatel nezaručuje, že Pro bude bez chyb nebo že se bude hodit pro konkrétní účel nabyvatele.
 
-5.4 Celková náhrada škody, kterou poskytovatel nabyvateli z této smlouvy hradí, je omezená na cenu, kterou nabyvatel zaplatil za posledních 12 měsíců před vznikem škody. Poskytovatel nehradí ušlý zisk, pokuty uložené nabyvateli nebo jeho zákazníkům ani nepřímé škody.
+5.4 Za chyby Pro poskytovatel odpovídá svou prací: nahlášenou chybu bez zbytečného odkladu opraví, nebo navrhne postup, jak ji obejít, a vydá opravenou verzi. Jiná práva z vad nabyvatel nemá.
 
-5.5 Omezení podle bodů 5.3 a 5.4 neplatí pro škodu způsobenou úmyslně nebo z hrubé nedbalosti, pro újmu na přirozených právech člověka a tam, kde je zákon nedovoluje.
+5.5 Poskytovatel nehradí škodu, ušlý zisk, pokuty uložené nabyvateli nebo jeho zákazníkům ani jinou újmu, která nabyvateli nebo jeho zákazníkům vznikne v souvislosti s Pro.
+
+5.6 Body 5.4 a 5.5 neplatí pro škodu způsobenou úmyslně nebo z hrubé nedbalosti, pro újmu na přirozených právech člověka a tam, kde vyloučení odpovědnosti zákon nedovoluje.
 
 ## 6. Osobní údaje a mlčenlivost
 

@@ -65,3 +65,7 @@ Ano, platící firmy dostanou přístup k repozitáři se zdrojovým kódem Pro.
 ### Kdo odpovídá za evidenci tržeb?
 
 Poplatník. EetKit Pro je nástroj, který evidenci usnadňuje. Není oficiálním produktem Finanční správy ČR.
+
+### Ručíte za škodu, když se něco pokazí?
+
+Ne penězi. Pro je zatím ověřené proti playgroundu finanční správy, v produkci ne. Za chyby odpovídáme prací: nahlášenou chybu bez zbytečného odkladu opravíme a vydáme opravenou verzi. Náhradu škody licence nezahrnuje, podrobnosti jsou v [licenčních podmínkách](https://kazalax.github.io/eetkit/licence/).
