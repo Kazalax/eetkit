@@ -4,6 +4,12 @@ Formát podle [Keep a Changelog](https://keepachangelog.com/cs/1.1.0/), verze po
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-11
+
+### Opraveno
+
+- Závislosti z .NET 10 zvednuté z 10.0.13 na 10.0.16. `System.Security.Cryptography.Xml` 10.0.13 tahal `Microsoft.Bcl.Cryptography` 10.0.13 se zranitelností [GHSA-jhxf-6qff-p2jg](https://github.com/advisories/GHSA-jhxf-6qff-p2jg) (CVE-2026-128145, odepření služby), kterou NuGet hlásí varováním NU1903.
+
 ## [0.2.0] - 2026-11-17
 
 ### Přidáno
