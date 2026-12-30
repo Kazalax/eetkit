@@ -13,7 +13,7 @@ internal sealed record ResponseContext(
     EetEnvironment Environment);
 
 /// <summary>
-/// Reads the server's SOAP response and classifies it (plan M2, decisions 5 to 7 and 10).
+/// Reads the server's SOAP response and classifies it.
 /// Elements are matched by namespace, not prefix: the server writes eet:, the samples v4:.
 /// </summary>
 internal static class ResponseParser

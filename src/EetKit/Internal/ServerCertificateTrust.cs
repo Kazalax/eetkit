@@ -5,7 +5,8 @@ namespace EetKit.Internal;
 /// <summary>
 /// Decides whether a certificate may sign EET responses: it must chain to the I.CA root bundled
 /// with the library (via the bundled I.CA Public CA/RSA 06/2022) and belong to Generální finanční
-/// ředitelství. Revocation is not checked, see plan M2 decision 4.
+/// ředitelství. Revocation is not checked: it would add network calls to
+/// every send, and a CRL server outage would stop the registration of sales.
 /// </summary>
 internal static class ServerCertificateTrust
 {

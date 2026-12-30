@@ -5,7 +5,7 @@ using Xunit;
 namespace EetKit.Tests;
 
 /// <summary>
-/// Acceptance test of M1: signing the data of each official sample with its playground
+/// Acceptance test: signing the data of each official sample with its playground
 /// certificate gives the same digest, signature and token as the sample, character for character.
 /// </summary>
 public sealed class SampleSignatureTests
