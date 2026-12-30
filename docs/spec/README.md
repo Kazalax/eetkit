@@ -1,7 +1,7 @@
 # Oficiální specifikace EET 2.0
 
 Staženo 6. 11. 2026 ze stránky https://eet.gov.cz/cs/pro-vyvojare/dokumenty-ke-stazeni.
-Soubory jsou beze změny. Při rozporu se zadáním platí tyto dokumenty.
+Soubory jsou beze změny.
 
 ## Rozhraní a data
 
@@ -35,13 +35,13 @@ Dokumenty označené TLP:AMBER (omezené šíření) v repu nejsou. Stáhněte s
 | `ca_eet-root_prod.pem`, `ca_eet-sub_prod.pem` | Kořenový a mezilehlý certifikát CA EET, produkce |
 | `CAEET_postupy_zadost_certifikat_v2.pdf` | Získání a obnova pokladního certifikátu |
 | `caeetapi_jwt.zip` | OpenAPI pro automatickou obnovu (`caeetapi_jwt.yml`) |
-| `CAEET_certifikacni_politika_v1.pdf` | Souhrn certifikační politiky (není v zadání) |
-| `CAEET_postupy_instalace_certifikatu_v1.pdf` | Modelové postupy instalace certifikátu (není v zadání) |
-| `CAEET_napoveda_webove_aplikace_v2.pdf` | Nápověda aplikace Správa pokladních certifikátů EET (není v zadání) |
+| `CAEET_certifikacni_politika_v1.pdf` | Souhrn certifikační politiky |
+| `CAEET_postupy_instalace_certifikatu_v1.pdf` | Modelové postupy instalace certifikátu |
+| `CAEET_napoveda_webove_aplikace_v2.pdf` | Nápověda aplikace Správa pokladních certifikátů EET |
 
 ## Ostatní
 
 | Soubor | Obsah |
 | --- | --- |
 | `EET2_Prezentace_Seminar_pro_vyvojare_23-.pdf` | Prezentace ze semináře pro vývojáře 23. 6. 2026 |
-| `import_evidencnich_jednotek-popis_strukt.pdf` | Struktura CSV pro hromadný import evidenčních jednotek v DIS+ (není v zadání) |
+| `import_evidencnich_jednotek-popis_strukt.pdf` | Struktura CSV pro hromadný import evidenčních jednotek v DIS+ |
